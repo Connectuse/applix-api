@@ -476,6 +476,11 @@ paths:
                 inscricaomunicipal:
                   type: string
                   example: ""
+                situacaocomercial:
+                  type: string
+                  enum: [C, F, Q]
+                  example: "C" 
+                  description: "C: Cliente | F: Fornecedor | Q: Conta Qualificada(CRM)"                 
                 rg:
                   type: object
                   properties:
